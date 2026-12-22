@@ -2,7 +2,7 @@
 
 Página web que convierte el Excel del baremo en el presupuesto en PDF. Se sube el Excel y se descarga el PDF. Todo ocurre en el navegador: no hay servidor y el Excel no sale del ordenador.
 
-## Uso
+##  Uso
 
 1. Abre `PLANTILLA_PRESUPUESTO.xlsx` y guárdala con otro nombre.
 2. Rellena las celdas amarillas de la hoja **Encabezado**.
