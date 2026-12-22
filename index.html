@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presupuesto en PDF</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main>
+  <h1>Presupuesto en PDF</h1>
+  <p class="intro">Sube el Excel del baremo con las cantidades y el encabezado rellenos.</p>
+
+  <label class="zona" id="zona">
+    <input type="file" id="archivo" accept=".xlsx,.xlsm">
+    <strong>Elegir Excel</strong>
+    <span>o arrástralo aquí</span>
+  </label>
+
+  <section id="resultado" aria-live="polite" hidden></section>
+
+  <p class="nota">El Excel se procesa en tu navegador. No se envía a ningún servidor.</p>
+</main>
+<script src="libs/xlsx.full.min.js"></script>
+<script src="libs/jspdf.umd.min.js"></script>
+<script src="libs/recursos.js"></script>
+<script src="leer-excel.js"></script>
+<script src="crear-pdf.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
